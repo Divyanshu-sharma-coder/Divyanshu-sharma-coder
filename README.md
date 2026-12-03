@@ -250,6 +250,6 @@ $$\color{#FFA500}\Huge\mathcal{Thought \space of \space the \space Day \space ðŸ
 
 <!-- QUOTE_START -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Roy%20T.%20Bennett&quote=I%20admire%20those%20who%20do%20good%20and%20expect%20nothing%20in%20return.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Simon%20Sinek&quote=Working%20hard%20for%20something%20we%20don't%20care%20about%20is%20called%20stress%3A%20Working%20hard%20for%20something%20we%20love%20is%20called%20passion.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
 </p>
 <!-- QUOTE_END -->
