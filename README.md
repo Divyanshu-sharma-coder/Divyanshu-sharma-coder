@@ -250,6 +250,6 @@ $$\color{#FFA500}\Huge\mathcal{Thought \space of \space the \space Day \space ðŸ
 
 <!-- QUOTE_START -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Barack%20Obama&quote=Change%20will%20not%20come%20if%20we%20wait%20for%20some%20other%20person%2C%20or%20if%20we%20wait%20for%20some%20other%20time.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Tony%20Robbins&quote=Life%20is%20a%20gift%2C%20and%20it%20offers%20us%20the%20privilege%2C%20opportunity%2C%20and%20responsibility%20to%20give%20something%20back%20by%20becoming%20more.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
 </p>
 <!-- QUOTE_END -->
