@@ -250,6 +250,6 @@ $$\color{#FFA500}\Huge\mathcal{Thought \space of \space the \space Day \space ðŸ
 
 <!-- QUOTE_START -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Joan%20Rivers&quote=Don't%20waste%20your%20energy%20on%20being%20angry%20at%20something%20that%20somebody%20did%20six%20months%20ago%20or%20a%20year%20ago.%20It's%20over.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Niccolo%20Machiavelli&quote=Make%20no%20small%20plans%20for%20they%20have%20no%20power%20to%20stir%20the%20soul.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
 </p>
 <!-- QUOTE_END -->
