@@ -250,6 +250,6 @@ $$\color{#FFA500}\Huge\mathcal{Thought \space of \space the \space Day \space ðŸ
 
 <!-- QUOTE_START -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Martin%20Luther&quote=Everything%20that%20is%20done%20in%20the%20world%20is%20done%20by%20hope.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Morihei%20Ueshiba&quote=Progress%20comes%20to%20those%20who%20train%20and%20train%3B%20reliance%20on%20secret%20techniques%20will%20get%20you%20nowhere.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
 </p>
 <!-- QUOTE_END -->
