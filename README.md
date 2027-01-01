@@ -250,6 +250,6 @@ $$\color{#FFA500}\Huge\mathcal{Thought \space of \space the \space Day \space ðŸ
 
 <!-- QUOTE_START -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Morihei%20Ueshiba&quote=Progress%20comes%20to%20those%20who%20train%20and%20train%3B%20reliance%20on%20secret%20techniques%20will%20get%20you%20nowhere.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
+  <img src="https://readme-daily-quotes.vercel.app/api?author=F.%20Scott%20Fitzgerald&quote=The%20world%20only%20exists%20in%20your%20eyes.%20You%20can%20make%20it%20as%20big%20or%20as%20small%20as%20you%20want.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Daily Quote Card">
 </p>
 <!-- QUOTE_END -->
